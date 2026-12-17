@@ -1,4 +1,4 @@
-const greeting = "Welcome to the grading system!";
+const greeting = "Hello Students!";
 
 function classifyGrade(mark) {
     if (mark > 39) {
