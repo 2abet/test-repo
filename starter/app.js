@@ -1,7 +1,7 @@
 const greeting = "Welcome to the grading system!!!!";
 
 function classifyGrade(mark) {
-    if (mark > 40) {
+    if (mark > 39) {
         return "Pass";
     }
     return "Fail";
