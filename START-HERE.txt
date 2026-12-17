@@ -1,0 +1,49 @@
+4CS024   /   Week 10   /   Git and GitHub practice
+Extract the whole ZIP to a new location. Work only in this practice copy.
+You need Git. Use Node.js to run app.js, or read the code and predict its output.
+There is no need for a GitHub account for the local exercises.
+
+FULL DEMO
+Open the starter folder in VS Code. Open its terminal. Follow slides 8 to 14
+in the teaching script. The initial comparison (> 40) deliberately fails for
+40. The classroom rule for this small exercise is that 40 counts as a pass.
+Keep the first line unchanged until slide 13.
+
+FAST START FOR THE CONFLICT
+Use the folder that contains this text file, outside the starter folder.
+In a terminal run the following lines individually. Use a new destination
+name if practice already exists. The example identity is for offline use only.
+
+git clone before-merge.bundle practice
+cd practice
+git config user.name "Class Demo"
+git config user.email "demo@example.invalid"
+git branch feature/login origin/feature/login
+git merge feature/login
+
+Expect a conflict in app.js. Open practice/app.js. Replace the entire block
+from <<<<<<< through >>>>>>> with this single line and save it.
+
+const greeting = "Hello and welcome";
+
+node app.js
+git add app.js
+git diff --staged
+git commit -m "Combine both greetings on the login screen"
+git branch -d feature/login
+git log --graph --oneline
+
+Expected output from Node, one line each
+Hello and welcome
+Fail
+Pass
+Pass
+
+The bundle is an offline copy of a demonstration repository. Its origin is
+a local file. Use it for the conflict exercise only. Use your own authorised
+workshop repository for GitHub work. No real passwords or keys are needed here.
+
+NO GIT AVAILABLE
+Compare reference/conflict.txt with reference/resolved.js on screen.
+reference/validation.js illustrates a follow-up change for a pull request.
+The example uses numeric marks only. No real student data is used.
